@@ -83,9 +83,12 @@ mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.Per
         mCustomLayout.setMinVerticalPercentage(88);
       //listener will be called only if percentageHeight is  >=88
 
-      /* IMPORTANT !! if you set any limit listener wont be called until this limit is reached!!
-       ex. if you set setMaxHORIZONTALPercentage(66) and layout reaches 80 ,if VERTICAL visibility is changed listener WONT be called
-*/ 
+      /* IMPORTANT !! if you set more than one limit then BOTH must be
+         reached in order for the listener to get called!!
+
+       ex. if you set setMaxHORIZONTALPercentage(66) 
+       and layout reaches 80 ,
+       if VERTICAL visibility is changed listener WONT be called */ 
 
         mCustomLayout.allowDuplicates(false);
     /* Sometimes if layout is too big it might have same visibility as the layout scrolls.If you dont want                   the listener to be called if last percentage value is the same set allowDuplicates to false (is true by default) */
