@@ -4,35 +4,34 @@
   ```java    
        mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.PercentageVisibilityListener() {
             @Override
-            public void onEvent(int fromHeight, int fromWidth, int percentageHeight, int percentageWidth) {
+            public void onVisibilityChange(int verticalClip, int horizontalClip, int percentageHeight, int percentageWidth) {
 
 
-                if(fromHeight==PercentageVisibilityLayout.TOP){
-                    // top part is not visible
-                }else if (fromHeight==PercentageVisibilityLayout.BOTTOM){
-                    // bottom part is not visible
+ if(verticalClip==PercentageVisibilityLayout.TOP){
+ // top part is not visible
+ }else if (verticalClip==PercentageVisibilityLayout.BOTTOM){
+ // bottom part is not visible
 
-                }else if (fromHeight==PercentageVisibilityLayout.TOP_AND_BOTTOM){
-                    // both parts (top and bottom) are not visible
-                }else if (fromHeight==PercentageVisibilityLayout.NOWHERE){
-                    // view is completely visible or completely invisible vertically 
-                }
+ }else if (verticalClip==PercentageVisibilityLayout.TOP_AND_BOTTOM){
+ // both parts (top and bottom) are not visible
+ }else if (verticalClip==PercentageVisibilityLayout.NOWHERE){
+ // view is completely visible or completely invisible vertically 
+ }
 
-                mText.setText("Visible height percentage is " + percentageHeight +"%");
+  mText.setText("Visible height percentage is " + percentageHeight +"%");
 
 
-                if(fromWidth==PercentageVisibilityLayout.LEFT){
-                    // left part is not visible
-                }else if (fromWidth==PercentageVisibilityLayout.RIGHT){
-                    // right part is not visible
+  if(horizontalClip==PercentageVisibilityLayout.LEFT){
+   // left part is not visible
+  }else if (horizontalClip==PercentageVisibilityLayout.RIGHT){
+   // right part is not visible
+  }else if (horizontalClip==PercentageVisibilityLayout.LEFT_AND_RIGHT){
+   // both parts ( left and right ) are not visible
+  }else if (horizontalClip==PercentageVisibilityLayout.NOWHERE){
+    // view is completely visible or completely invisible horizontally
+   }
 
-                }else if (fromWidth==PercentageVisibilityLayout.LEFT_AND_RIGHT){
-                    // both parts ( left and right ) are not visible
-                }else if (fromWidth==PercentageVisibilityLayout.NOWHERE){
-                    // view is completely visible or completely invisible horizontally
-                }
-
-               mText.setText("Visible width percentage is " + percentageWidht  +"%");
+  mText.setText("Visible width percentage is " + percentageWidht  +"%");
 
             }
         });
@@ -46,8 +45,8 @@
   ```java    
    mCustomLayout.setPixelVisibilityListener(new PercentageVisibilityLayout.PixelVisibilityListener() {
             @Override
-            public void onEvent(int fromHeight, int fromWidth, int pixelHeight, int pixelWidth) {
-                //Same use as above.Only the pixelHeight/pixelWidth are representing visible pixels and not visible percentage
+            public void onVisibilityChange(int fromHeight, int fromWidth, int pixelHeight, int pixelWidth) {
+  //Same use as above.Only the pixelHeight/pixelWidth are representing visible pixels and not visible percentage
             }
         });
 
