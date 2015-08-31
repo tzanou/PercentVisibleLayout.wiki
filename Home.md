@@ -51,6 +51,7 @@
             }
         });
 
+ ```
 ##Other Methods
 
 
@@ -80,3 +81,5 @@
 
         mCustomLayout.resetPercentageLimits();
      //Resets all limits
+
+ ```
