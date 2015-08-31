@@ -16,8 +16,11 @@ mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.Per
  }else if (verticalClip==PercentageVisibilityLayout.TOP_AND_BOTTOM){
  // both parts (top and bottom) are not visible
 
- }else if (verticalClip==PercentageVisibilityLayout.NOWHERE){
- // view is completely visible or completely invisible vertically 
+ }else if (verticalClip==PercentageVisibilityLayout.NOWHERE && percentageHeight==0){
+ // view is completely invisible vertically 
+
+ }else if (verticalClip==PercentageVisibilityLayout.NOWHERE && percentageHeight==100){
+ // view is completely visible vertically 
 
  }
 
@@ -33,8 +36,11 @@ mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.Per
   }else if (horizontalClip==PercentageVisibilityLayout.LEFT_AND_RIGHT){
    // both parts ( left and right ) are not visible
 
-  }else if (horizontalClip==PercentageVisibilityLayout.NOWHERE){
-    // view is completely visible or completely invisible horizontally
+  }else if (horizontalClip==PercentageVisibilityLayout.NOWHERE && percentageWidht==0 ){
+    // view is completely invisible horizontally
+
+   }else if (horizontalClip==PercentageVisibilityLayout.NOWHERE && percentageWidht==100 ){
+    // view is completely visible horizontally
 
    }
 
