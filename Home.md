@@ -2,7 +2,7 @@
 
 
   ```java    
-       mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.PercentageVisibilityListener() {
+mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.PercentageVisibilityListener() {
             @Override
             public void onVisibilityChange(int verticalClip, int horizontalClip, int percentageHeight, int percentageWidth) {
 
