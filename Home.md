@@ -56,7 +56,7 @@ public void onVisibilityChange(int verticalClip, int horizontalClip, int percent
 ```
 
 
-##PixelVisibilityListener
+##OnVisibilityPixelChangedListener
 
 
   ```java    
