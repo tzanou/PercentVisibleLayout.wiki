@@ -1,25 +1,29 @@
-##PercentageVisibilityListener
+
+
+
+
+##OnVisibilityPercentChangedListener
 
 
   ```java    
-mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.PercentageVisibilityListener() {
+mCustomLayout.setOnVisibilityPercentChangedListener(new PercentVisibleLayout.OnVisibilityPercentChanged() {
  @Override
- public void onVisibilityChange(int verticalClip, int horizontalClip, int percentageHeight, int percentageWidth) {
+public void onVisibilityChange(int verticalClip, int horizontalClip, int percentageHeight, int percentageWidth) {
 
 
- if(verticalClip==PercentageVisibilityLayout.TOP){
+ if(verticalClip==PercentVisibleLayout.TOP){
  // top part is not visible
 
- }else if (verticalClip==PercentageVisibilityLayout.BOTTOM){
+ }else if (verticalClip==PercentVisibleLayout.BOTTOM){
  // bottom part is not visible
 
- }else if (verticalClip==PercentageVisibilityLayout.TOP_AND_BOTTOM){
+ }else if (verticalClip==PercentVisibleLayout.TOP_AND_BOTTOM){
  // both parts (top and bottom) are not visible
 
- }else if (verticalClip==PercentageVisibilityLayout.NOWHERE && percentageHeight==0){
+ }else if (verticalClip==PercentVisibleLayout.NOWHERE && percentageHeight==0){
  // view is completely invisible vertically 
 
- }else if (verticalClip==PercentageVisibilityLayout.NOWHERE && percentageHeight==100){
+ }else if (verticalClip==PercentVisibleLayout.NOWHERE && percentageHeight==100){
  // view is completely visible vertically 
 
  }
@@ -27,19 +31,19 @@ mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.Per
   mText.setText("Visible height percentage is " + percentageHeight +"%");
 
 
-  if(horizontalClip==PercentageVisibilityLayout.LEFT){
+  if(horizontalClip==PercentVisibleLayout.LEFT){
    // left part is not visible
 
-  }else if (horizontalClip==PercentageVisibilityLayout.RIGHT){
+  }else if (horizontalClip==PercentVisibleLayout.RIGHT){
    // right part is not visible
 
-  }else if (horizontalClip==PercentageVisibilityLayout.LEFT_AND_RIGHT){
+  }else if (horizontalClip==PercentVisibleLayout.LEFT_AND_RIGHT){
    // both parts ( left and right ) are not visible
 
-  }else if (horizontalClip==PercentageVisibilityLayout.NOWHERE && percentageWidht==0 ){
+  }else if (horizontalClip==PercentVisibleLayout.NOWHERE && percentageWidht==0 ){
     // view is completely invisible horizontally
 
-   }else if (horizontalClip==PercentageVisibilityLayout.NOWHERE && percentageWidht==100 ){
+   }else if (horizontalClip==PercentVisibleLayout.NOWHERE && percentageWidht==100 ){
     // view is completely visible horizontally
 
    }
@@ -56,7 +60,7 @@ mCustomLayout.setPercentageVisibilityListener(new PercentageVisibilityLayout.Per
 
 
   ```java    
-   mCustomLayout.setPixelVisibilityListener(new PercentageVisibilityLayout.PixelVisibilityListener() {
+   mCustomLayout.setOnVisibilityPixelChangedListener(new PercentVisibleLayout.OnVisibilityPixelChanged() {
             @Override
             public void onVisibilityChange(int fromHeight, int fromWidth, int pixelHeight, int pixelWidth) {
   //Same use as above.Only the pixelHeight/pixelWidth are representing visible pixels and not visible percentage
